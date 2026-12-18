@@ -1,5 +1,5 @@
 # --- Build stage ---
-FROM node:20-alpine AS builder
+FROM node:24-alpine AS builder
 
 # Native addons (better-sqlite3)
 RUN apk add --no-cache python3 make g++
@@ -27,7 +27,7 @@ COPY drizzle/ drizzle/
 RUN pnpm build
 
 # --- Production stage (minimal) ---
-FROM node:20-alpine
+FROM node:24-alpine
 
 WORKDIR /app
 

@@ -17,7 +17,6 @@ export default defineConfig(
         build: {
           outDir: 'dist',
           emptyOutDir: false,
-          minify: 'esbuild',
           lib: {
             entry: {
               'scout-screenshot': 'src/vendor/screenshot.ts',
